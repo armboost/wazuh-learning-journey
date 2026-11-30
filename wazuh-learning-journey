@@ -16,12 +16,12 @@
     <script>
         
     var user = {
-        api_key : "405212b1772a957c3de685face44004936ea2047a957a9cf19955f84f0a58a4b",
+        api_key : "",
         username : "admin"
     }
     
     
-        var csrf_token = "+eFapXj63TGFIglO4w4aWnguBLoKJTVHKC2Mj3ug2v1Oe9tzgdciGMEy+QEJpSBzcwa0uqHzstOXnJDx2/zpBA=="
+        var csrf_token = ""
     
     </script>
 </head>
