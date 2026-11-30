@@ -1,14 +1,57 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GoPhish Dashboard Capture — Sanitized</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sanitized GoPhish dashboard evidence">
+  <title>Dashboard - GoPhish (Sanitized Evidence)</title>
+  <style>
+    body { font: 14px Arial, sans-serif; color: #333; margin: 2rem; }
+    h1, h2 { border-bottom: 1px solid #ddd; padding-bottom: .4rem; }
+    .notice { background: #eaf5fb; border: 1px solid #bce8f1; padding: 1rem; }
+    .metrics { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1rem 0; }
+    .metric { border: 1px solid #ddd; border-radius: 4px; min-width: 130px; padding: 1rem; }
+    .metric strong { display: block; font-size: 1.5rem; margin-top: .5rem; }
+    table { border-collapse: collapse; width: 100%; margin-top: 1rem; }
+    th, td { border: 1px solid #ddd; padding: .6rem; text-align: left; }
+    th { background: #f5f5f5; }
+    .status { color: #31708f; }
+  </style>
 </head>
 <body>
+  <header>
+    <h1>GoPhish Dashboard</h1>
+    <p class="notice"><strong>Sanitized lab evidence.</strong> This static capture records dashboard results. API keys and session tokens are omitted; links and interactive controls have been removed.</p>
+  </header>
+
   <main>
-    <h1>GoPhish Dashboard Capture</h1>
-    <p>This captured HTML was sanitized because it contained an exposed API key and session token.</p>
-    <p>Credentials and session tokens have been removed. Rotate or revoke any exposed credentials before using the GoPhish instance.</p>
+    <section aria-labelledby="overview">
+      <h2 id="overview">Phishing Success Overview</h2>
+      <p>Campaign: Ubuntu VM Test · Captured November 29, 2026, 4:23:53 pm</p>
+      <p>Success rate: 0%</p>
+      <div class="metrics" aria-label="Campaign metrics">
+        <div class="metric">Email sent<strong>3</strong></div>
+        <div class="metric">Email opened<strong>2</strong></div>
+        <div class="metric">Clicked link<strong>2</strong></div>
+        <div class="metric">Submitted data<strong>0</strong></div>
+        <div class="metric">Email reported<strong>0</strong></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="campaigns">
+      <h2 id="campaigns">Recent Campaigns</h2>
+      <table>
+        <thead>
+          <tr><th>Name</th><th>Created</th><th>Sent</th><th>Opened</th><th>Clicked</th><th>Submitted</th><th>Reported</th><th>Status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>VM Test</td><td>November 29th 2026, 5:38:02 pm</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td class="status">In progress</td></tr>
+          <tr><td>Ubuntu VM Test</td><td>November 29th 2026, 4:23:53 pm</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>Completed</td></tr>
+          <tr><td>First Lab Simulation</td><td>November 29th 2026, 4:14:51 pm</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>Completed</td></tr>
+        </tbody>
+      </table>
+    </section>
   </main>
 </body>
 </html>
