@@ -1,0 +1,14 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GoPhish Dashboard Capture — Sanitized</title>
+</head>
+<body>
+  <main>
+    <h1>GoPhish Dashboard Capture</h1>
+    <p>This captured HTML was sanitized because it contained an exposed API key and session token.</p>
+    <p>Credentials and session tokens have been removed. Rotate or revoke any exposed credentials before using the GoPhish instance.</p>
+  </main>
+</body>
+</html>
