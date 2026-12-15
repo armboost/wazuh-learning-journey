@@ -11,7 +11,7 @@ This repository documents my real-world lab work with Wazuh, including setup, co
 **Lab Environment:**
 - **Manager:** Windows bare metal (Wazuh 4.9.2 dashboard)
 - **Agent:** Ubuntu 22.04 VM running in VirtualBox
-- **Host Machine:** Asus Nitro AN515 (8GB RAM, GTX 1050, DDR4 2667MHz)
+- **Host Machine:** Asus Nitro AN515 (16GB RAM, GTX 1050, DDR4 2667MHz)
 - **Network:** Bridged Adapter (VirtualBox) — Agent IP reaching Manager at `192.168.1.x`
 
 ---
