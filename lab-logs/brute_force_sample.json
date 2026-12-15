@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-12-15T17:45:00Z",
+  "agent": "ubuntu-2204-agent",
+  "rule": {
+    "level": 10,
+    "description": "PAM: Multiple failed login attempts.",
+    "mitre": {"id": ["T1110"], "tactic": ["Credential Access"], "technique": ["Brute Force"]}
+  },
+  "srcip": "192.168.1.99",
+  "dstuser": "root"
+}
